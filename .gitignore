@@ -1,0 +1,31 @@
+# Secrets
+.env
+credentials.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual env
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Models / Pickle
+*.pickle
+*.pkl
+*.h5
+pretrained_models/
+
+# Logs
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
